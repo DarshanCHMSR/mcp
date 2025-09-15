@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "web-crawler-mcp": {
+      "command": "c:\\Users\\Darsh\\OneDrive\\Desktop\\Python projects\\mcp\\myenv\\Scripts\\python.exe",
+      "args": ["main.py"],
+      "cwd": "c:\\Users\\Darsh\\OneDrive\\Desktop\\Python projects\\mcp",
+      "env": {
+        "PYTHONPATH": "c:\\Users\\Darsh\\OneDrive\\Desktop\\Python projects\\mcp"
+      }
+    }
+  }
+}
